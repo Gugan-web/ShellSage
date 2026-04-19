@@ -1,0 +1,12 @@
+README.md
+setup.py
+shellsage/__init__.py
+shellsage/cli.py
+shellsage/engine.py
+shellsage/executor.py
+shellsage/safety.py
+shellsage.egg-info/PKG-INFO
+shellsage.egg-info/SOURCES.txt
+shellsage.egg-info/dependency_links.txt
+shellsage.egg-info/entry_points.txt
+shellsage.egg-info/top_level.txt
